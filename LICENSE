@@ -1,13 +1,16 @@
-This repository holds several packages under different licences. The licence
-file inside each package is the one that applies to that package.
+This repository holds several parts under different licences. The licence file
+inside each part is the one that applies to that part.
 
 packages/livekit-plugins-saidwire   Apache-2.0   packages/livekit-plugins-saidwire/LICENSE
 packages/pipecat-saidwire           MIT          packages/pipecat-saidwire/LICENSE
 packages/n8n-nodes-saidwire         MIT          packages/n8n-nodes-saidwire/LICENSE
 packages/ai-sdk-saidwire            MIT          packages/ai-sdk-saidwire/LICENSE
 packages/saidwire-mcp               MIT          packages/saidwire-mcp/LICENSE
+templates/                          MIT          templates/LICENSE
+prompts/                            MIT          prompts/LICENSE
+docs/                               MIT          docs/LICENSE
 
-templates/, prompts/ and docs/ do not declare a licence yet. No licence is
-granted for those folders until a licence file is added here.
+Each template in templates/ also carries its own copy of the MIT licence, so it
+stays licensed when you copy it out of this repository.
 
-Copyright (c) 2026 Saidwire
+Copyright (c) 2026 Saidwire LLC

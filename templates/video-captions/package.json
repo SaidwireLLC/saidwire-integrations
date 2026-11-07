@@ -2,6 +2,7 @@
   "name": "saidwire-video-captions",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Make SRT and WebVTT captions for a video, and preview them in the browser.",
   "engines": { "node": ">=20.12" },

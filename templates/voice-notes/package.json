@@ -2,6 +2,7 @@
   "name": "saidwire-voice-notes",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Talk into the browser, watch the words appear, keep the note.",
   "engines": { "node": ">=20.12" },
