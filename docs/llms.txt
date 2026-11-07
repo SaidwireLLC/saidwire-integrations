@@ -25,7 +25,7 @@ Key facts for code that calls the API:
 
 ## Docs
 
-- [Agent quickstart](https://saidwire.com/docs/agents): the shortest working path for AI coding tools
+- [Agent quickstart](https://github.com/SaidwireLLC/saidwire-integrations/blob/main/docs/AGENT_QUICKSTART.md): the shortest working path for AI coding tools
 - [Quickstart](https://saidwire.com/docs): first transcript in Python, Node.js and curl
 - [API reference](https://saidwire.com/docs/api): every parameter, message, error, limit and compatibility note
 - [Accepted but ignored parameters](https://saidwire.com/docs/api#ignored-parameters): parameters that have no effect
