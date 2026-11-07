@@ -1,0 +1,36 @@
+---
+description: Saidwire API facts and key handling. Apply when code calls Saidwire or api.saidwire.com, or when the user adds speech-to-text with Saidwire.
+alwaysApply: false
+---
+
+# Saidwire rules
+
+## API key
+
+- The key lives on a server, in `SAIDWIRE_API_KEY`. Never put it in browser or mobile code, in a repository, or in a variable with a client prefix (`NEXT_PUBLIC_`, `VITE_`, `EXPO_PUBLIC_`, `REACT_APP_`).
+- Browser apps call your own server route, and that route calls Saidwire. There are no short-lived browser tokens.
+- The route spends audio hours, so protect it with the app's login.
+
+## API facts
+
+Use exactly these, and do not guess.
+
+- Auth header: `Authorization: Token <key>`. `Authorization: Bearer <key>` also works.
+- File: `POST https://api.saidwire.com/v1/listen?punctuate=true` with the raw audio as the body and a `Content-Type` such as `audio/webm`. Text is at `results.channels[0].alternatives[0].transcript`, and word timings are in `.words[]` (`punctuated_word`, `start`, `end`). Add `utterances=true` for `results.utterances[]`.
+- File already online: same URL, `Content-Type: application/json`, body `{"url": "<public or signed link>"}`. It must download within 30 seconds.
+- Subtitles: `POST https://api.saidwire.com/v1/audio/transcriptions`, multipart fields `file`, `model=saidwire-en`, `response_format=srt` or `vtt`.
+- Formats: WAV, MP3, FLAC, Ogg/Opus, WebM. For video, extract the audio on the server first.
+- Limits: 100 MB and 60 minutes per request, 2 file requests at once per key. The request waits for the full result. There are no callbacks or webhooks.
+- Live words: `wss://api.saidwire.com/v1/listen?encoding=linear16&sample_rate=<rate>&interim_results=true&punctuate=true`, with the same auth header, opened from the server. Send binary audio in real time, 20-100 ms at a time. Send `{"type":"KeepAlive"}` if no audio is flowing, because the stream closes after 10 seconds of nothing. Send `{"type":"CloseStream"}` when done. Replace the shown text on each `is_final:false` message, and keep text from `is_final:true` messages.
+- English only. Mono only.
+
+## Not available
+
+Speaker labels, key-term boosting, redaction, number formatting, translation and summaries are not available. `diarize`, `keyterm`, `keywords`, `redact`, `numerals`, `multichannel`, `summarize` and `callback` are accepted but silently ignored, so do not use them or build UI for them. `confidence` is always 0.95, so do not show it.
+
+## Errors
+
+- 401: bad key.
+- 402, or 429 with `insufficient_quota`: hours used up. Do not retry.
+- 413: too big or too long.
+- Other 429 and 5xx: wait for `Retry-After`, then retry.

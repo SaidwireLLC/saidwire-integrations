@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "saidwire": {
+      "command": "uvx",
+      "args": ["saidwire-mcp==0.1.1"],
+      "env": {
+        "SAIDWIRE_API_KEY": "${SAIDWIRE_API_KEY}"
+      }
+    }
+  }
+}

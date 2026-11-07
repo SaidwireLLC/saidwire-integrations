@@ -1,0 +1,15 @@
+{
+  "name": "saidwire",
+  "owner": { "name": "Saidwire", "email": "support@saidwire.com" },
+  "metadata": {
+    "description": "Saidwire speech-to-text for Cursor",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "saidwire",
+      "source": "./plugins/saidwire-cursor",
+      "description": "Transcribe audio from Cursor, and add Saidwire speech-to-text to your app with the key kept on your server."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "saidwire",
+  "displayName": "Saidwire Speech-to-Text",
+  "version": "0.1.0",
+  "description": "Transcribe audio files and public audio links from Cursor, and add Saidwire speech-to-text to your app with the key kept on your server. English only. Needs a Saidwire API key.",
+  "author": { "name": "Saidwire", "email": "support@saidwire.com" },
+  "homepage": "https://saidwire.com/docs/api",
+  "repository": "https://github.com/SaidwireLLC/saidwire-integrations",
+  "license": "MIT",
+  "keywords": ["speech-to-text", "transcription", "subtitles", "audio", "mcp"],
+  "logo": "assets/logo.svg",
+  "variables": {
+    "type": "object",
+    "required": ["SAIDWIRE_API_KEY"],
+    "properties": {
+      "SAIDWIRE_API_KEY": {
+        "type": "string",
+        "title": "Saidwire API key",
+        "description": "Starts with sk_live_. Get one at https://saidwire.com/dev: 120 free hours, no card."
+      }
+    }
+  }
+}
