@@ -1,0 +1,25 @@
+{
+  "name": "saidwire",
+  "displayName": "Saidwire Speech-to-Text",
+  "version": "0.1.0",
+  "description": "Transcribe audio files and public audio links to text, SRT/VTT subtitles or word timestamps, using the Saidwire speech-to-text API. English only. Needs a Saidwire API key.",
+  "author": { "name": "Saidwire", "email": "support@saidwire.com", "url": "https://saidwire.com" },
+  "homepage": "https://saidwire.com/docs/api",
+  "repository": "https://github.com/SaidwireLLC/saidwire-integrations",
+  "license": "MIT",
+  "keywords": ["speech-to-text", "transcription", "subtitles", "audio"],
+  "icon": "./assets/logo.svg",
+  "documentationUrl": "https://github.com/SaidwireLLC/saidwire-integrations/tree/main/plugins/saidwire-claude#readme",
+  "supportUrl": "https://github.com/SaidwireLLC/saidwire-integrations/issues",
+  "privacyPolicyUrl": "https://saidwire.com/legal/api-privacy",
+  "termsOfServiceUrl": "https://saidwire.com/legal/api-terms",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Saidwire API key",
+      "description": "Starts with sk_live_. Get one at https://saidwire.com/dev: 120 free hours, no card.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

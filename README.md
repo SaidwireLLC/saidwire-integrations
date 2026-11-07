@@ -13,6 +13,8 @@ This repository holds client code only. Everything here talks to the public API 
 | [`packages/n8n-nodes-saidwire`](packages/n8n-nodes-saidwire) | n8n community node | `n8n-nodes-saidwire` in n8n's Community Nodes screen | MIT |
 | [`packages/ai-sdk-saidwire`](packages/ai-sdk-saidwire) | Provider for the Vercel AI SDK | `npm install @saidwire/ai-sdk-provider` | MIT |
 | [`packages/saidwire-mcp`](packages/saidwire-mcp) | MCP server for transcribing files and links | `uvx saidwire-mcp` | MIT |
+| [`plugins/saidwire-claude`](plugins/saidwire-claude) | Claude plugin: a transcribe skill and the local MCP server | See its README | MIT |
+| [`plugins/saidwire-cursor`](plugins/saidwire-cursor) | Cursor plugin: rules, skills and the local MCP server | See its README | MIT |
 | [`templates`](templates) | Small apps to copy: voice notes, meeting notes, video captions, podcast transcripts | See each template's README | MIT |
 | [`prompts`](prompts) | One copy-paste prompt per AI coding tool. Start at [`INDEX.md`](prompts/INDEX.md) | Copy and paste | MIT |
 | [`docs`](docs) | [`AGENT_QUICKSTART.md`](docs/AGENT_QUICKSTART.md) and [`llms.txt`](docs/llms.txt), written for AI coding tools | Read | MIT |

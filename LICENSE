@@ -9,6 +9,8 @@ packages/saidwire-mcp               MIT          packages/saidwire-mcp/LICENSE
 templates/                          MIT          templates/LICENSE
 prompts/                            MIT          prompts/LICENSE
 docs/                               MIT          docs/LICENSE
+plugins/saidwire-claude             MIT          plugins/saidwire-claude/LICENSE
+plugins/saidwire-cursor             MIT          plugins/saidwire-cursor/LICENSE
 
 Each template in templates/ also carries its own copy of the MIT licence, so it
 stays licensed when you copy it out of this repository.
