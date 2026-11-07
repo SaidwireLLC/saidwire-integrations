@@ -171,7 +171,7 @@ ruff check . && ruff format --check .
 
 ## Support
 
-Open an issue on this repository, or email support@saidwire.com.
+[Open an issue](https://github.com/SaidwireLLC/saidwire-integrations/issues), or email support@saidwire.com.
 
 ## License
 

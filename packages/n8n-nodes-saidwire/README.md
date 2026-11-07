@@ -117,4 +117,5 @@ npm run dev         # starts a local n8n with this node loaded
 
 ## Version history
 
+- **0.1.1**: new repository links and cleaned-up text.
 - **0.1.0**: initial release, with the Transcribe operation, five response formats and the Saidwire API credential.

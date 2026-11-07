@@ -1,17 +1,19 @@
 # Saidwire MCP server
 
-<!-- mcp-name: io.github.Saidwire/saidwire-mcp -->
+<!-- mcp-name: com.saidwire/saidwire-mcp -->
 
 Speech-to-text for Claude Desktop, Claude Code, Cursor, Windsurf, VS Code and any other
 [Model Context Protocol](https://modelcontextprotocol.io) client. Ask your assistant to
 transcribe a recording on your computer or at a public URL, and get plain text, subtitles
 (SRT/VTT) or word-level timestamps back.
 
-> "Transcribe ~/Downloads/standup.m4a and list the action items."
+> "Transcribe ~/Downloads/standup.mp3 and list the action items."
 > "Make subtitles for https://example.com/talk.mp3 and save them to ~/talk.srt."
 
 - **English** speech-to-text, punctuated and capitalised.
-- WAV, MP3, FLAC, Ogg/Opus, WebM, M4A/MP4 and AAC, up to 100 MB / 60 minutes per file.
+- WAV, MP3, FLAC, Ogg/Opus, WebM, AAC and M4A/MP4, up to 100 MB / 60 minutes per file. For
+  M4A/MP4, the file index must be at the start of the file (with ffmpeg, add
+  `-movflags +faststart`). Phone recordings often have it at the end, so convert those first.
 - **$0.30 per audio hour.** New keys include **120 free hours, no card needed**.
 - Built and maintained by [Saidwire](https://saidwire.com), the company that runs the service.
 
@@ -48,9 +50,6 @@ Settings → Developer → Edit Config (`claude_desktop_config.json`), then rest
 
 If Claude says it cannot find `uvx`, replace `"uvx"` with the full path from `which uvx`
 (it usually ends in `/.local/bin/uvx`). Desktop apps do not always see your shell's PATH.
-
-Or double-click `saidwire-mcp.mcpb` (from https://github.com/SaidwireLLC/saidwire-integrations/releases) to install it as a Claude
-Desktop extension; Claude asks for the key.
 
 ### Claude Code
 

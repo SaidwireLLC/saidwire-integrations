@@ -37,6 +37,8 @@ dependencies = ["livekit-agents>=1.8.10", "aiohttp"]
 Documentation = "https://saidwire.com/docs/api"
 Website = "https://saidwire.com"
 Source = "https://github.com/SaidwireLLC/saidwire-integrations/tree/main/packages/livekit-plugins-saidwire"
+Issues = "https://github.com/SaidwireLLC/saidwire-integrations/issues"
+Changelog = "https://github.com/SaidwireLLC/saidwire-integrations/blob/main/packages/livekit-plugins-saidwire/CHANGELOG.md"
 
 [dependency-groups]
 dev = ["pytest>=8", "pytest-asyncio>=0.25", "ruff>=0.8", "mypy>=1.13", "numpy"]

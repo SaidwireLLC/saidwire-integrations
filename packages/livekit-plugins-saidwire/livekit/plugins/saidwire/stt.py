@@ -480,7 +480,7 @@ class SpeechStream(stt.SpeechStream):
                 return
             # A new connection restarts the server's audio clock at zero, so anchor the offset
             # on its first frame, and close out a turn the old connection left open.
-            # Not in livekit-agents 1.8.10 itself; added on its main branch on 2026-11-02.
+            # Not in livekit-agents 1.8.10; present in 1.8.11.
             restart_clock = getattr(self._input_ch, "restart_provider_clock", None)
             if restart_clock is not None:
                 restart_clock()

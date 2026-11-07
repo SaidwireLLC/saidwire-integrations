@@ -11,7 +11,7 @@ back.
 Saidwire is English-only. Pricing is $0.30 per audio hour, billed per second of audio
 sent. This plugin is built and maintained by Saidwire, the company that runs the service.
 
-Tested with livekit-agents 1.8.10.
+Tested with livekit-agents 1.8.10 and 1.8.11.
 
 ## Installation
 
@@ -122,4 +122,4 @@ ruff check . && ruff format --check . && mypy livekit
 
 ## Support
 
-Open an issue on the source repository, or email support@saidwire.com.
+[Open an issue](https://github.com/SaidwireLLC/saidwire-integrations/issues), or email support@saidwire.com.

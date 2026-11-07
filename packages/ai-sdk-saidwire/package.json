@@ -1,6 +1,6 @@
 {
   "name": "@saidwire/ai-sdk-provider",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Saidwire speech-to-text provider for the Vercel AI SDK (transcribe).",
   "license": "MIT",
   "author": "Saidwire <support@saidwire.com>",

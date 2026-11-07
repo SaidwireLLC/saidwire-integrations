@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "saidwire-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Saidwire speech-to-text for Claude, Cursor and other MCP clients: transcribe audio files and URLs, with SRT/VTT and word timestamps."
 readme = "README.md"
 license = "MIT"
@@ -29,6 +29,7 @@ dependencies = [
 Homepage = "https://saidwire.com/dev"
 Documentation = "https://saidwire.com/docs/api"
 Repository = "https://github.com/SaidwireLLC/saidwire-integrations/tree/main/packages/saidwire-mcp"
+Issues = "https://github.com/SaidwireLLC/saidwire-integrations/issues"
 
 [project.scripts]
 saidwire-mcp = "saidwire_mcp.server:main"
