@@ -1,0 +1,15 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Saidwire",
+  "description": "Speech-to-text API for English audio: live streaming over a WebSocket and file transcription over HTTP, with client packages for LiveKit, Pipecat, n8n, the AI SDK and MCP.",
+  "folders": ["docs", "packages", "templates"],
+  "excludeFolders": ["**/node_modules", "**/dist", "**/test", "**/tests", "**/public", "**/lib", "**/examples"],
+  "excludeFiles": ["CHANGELOG.md", "LICENSE", "llms-install.md"],
+  "rules": [
+    "Keep the Saidwire API key on a server. Never put it in browser or mobile code, or in a variable with a client prefix such as NEXT_PUBLIC_ or VITE_.",
+    "Browser apps call your own server route, and that route calls Saidwire. There are no short-lived browser tokens.",
+    "Saidwire is English only and mono only.",
+    "Do not use diarize, keyterm, keywords, redact, numerals, multichannel, summarize or callback. They are accepted but silently ignored.",
+    "Files are limited to 100 MB and 60 minutes per request. There are no callbacks or webhooks."
+  ]
+}
