@@ -14,7 +14,7 @@ transcribe a recording on your computer or at a public URL, and get plain text, 
 - WAV, MP3, FLAC, Ogg/Opus, WebM, AAC and M4A/MP4, up to 100 MB / 60 minutes per file. For
   M4A/MP4, the file index must be at the start of the file (with ffmpeg, add
   `-movflags +faststart`). Phone recordings often have it at the end, so convert those first.
-- **$0.30 per audio hour.** New keys include **120 free hours, no card needed**.
+- **$0.25 per audio hour.** New keys include **120 free hours, no card needed**.
 - Built and maintained by [Saidwire](https://saidwire.com), the company that runs the service.
 
 ## 1. Get a free API key
